@@ -56,6 +56,13 @@ h3,h4{
     }
 
     .card{
-        max-width: 350px;
+        max-width: 300px;
     }
+}
+
+@media (max-width: 660px) {
+    .card{
+        max-width: none;
+    }
+
 }
