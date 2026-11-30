@@ -54,6 +54,12 @@
   font-size: 1.25rem;
 }
 
+.transaction-dialog app-transaction-form {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
 @media (max-width: 600px) {
   .transactions-main {
     padding: 20px 16px;

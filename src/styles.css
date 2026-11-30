@@ -286,6 +286,7 @@ textarea {
   resize: vertical;
 }
 
+input[type="date"],
 input[type="month"] {
   display: block;
   min-width: 0;

@@ -1,3 +1,31 @@
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  min-width: 0;
+}
+
+.form-field-div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+}
+
+.form-field-div input,
+.form-field-div select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+button {
+  margin-top: 10px;
+}
+
 button{
     margin-top: 10px;
 }
