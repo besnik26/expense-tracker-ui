@@ -19,16 +19,6 @@
   color: var(--navy-light);
 }
 
-.filter-field input[type="month"] {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  box-sizing: border-box;
-  -webkit-appearance: none;
-  appearance: none;
-  height: 44px;
-}
 
 .filter-field input,
 .filter-field select {
