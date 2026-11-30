@@ -27,6 +27,7 @@
   box-sizing: border-box;
   -webkit-appearance: none;
   appearance: none;
+  height: 44px;
 }
 
 .filter-field input,
